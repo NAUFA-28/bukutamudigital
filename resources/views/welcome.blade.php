@@ -29,7 +29,7 @@
     <section class="flex flex-col md:flex-row items-center justify-between px-10 py-20">
 
         <!-- Text -->
-        <div class="max-w-xl animate-pulse">
+        <div class="max-w-xl">
 
             <h1 class="text-6xl font-extrabold leading-tight mb-6">
                 Sistem Buku Tamu Modern
