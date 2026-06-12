@@ -22,7 +22,6 @@ public function index(Request $request)
         'search'
     ));
 }
-
     public function create()
     {
         return view('attendances.create');
@@ -36,12 +35,11 @@ public function index(Request $request)
             'visit_date' => 'required',
         ]);
 
-        Attendance::create([
-            'user_id' => auth()->id(),
-            'guest_name' => $request->guest_name,
-            'purpose' => $request->purpose,
-            'visit_date' => $request->visit_date,
-        ]);
+            Attendance::create([
+    'guest_name' => $request->guest_name,
+    'purpose' => $request->purpose,
+    'visit_date' => $request->visit_date,
+]);
 
         return redirect('/attendances')
             ->with('success', 'Attendance berhasil ditambahkan');

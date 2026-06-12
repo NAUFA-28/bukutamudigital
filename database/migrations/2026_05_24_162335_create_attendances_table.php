@@ -12,8 +12,15 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('attendances', function (Blueprint $table) {
+
             $table->id();
+
+            $table->string('guest_name');
+            $table->string('purpose');
+            $table->date('visit_date');
+
             $table->timestamps();
+
         });
     }
 

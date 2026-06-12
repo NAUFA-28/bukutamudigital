@@ -10,7 +10,9 @@ use App\Http\Controllers\AttendanceController;
 | Landing Page
 |--------------------------------------------------------------------------
 */
-
+Route::get('/test', function () {
+    return 'Laravel jalan';
+});
 Route::get('/', function () {
     return view('welcome');
 });
